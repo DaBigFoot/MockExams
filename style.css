@@ -1,0 +1,37 @@
+/* style.css */
+body {
+ background: lightgrey;
+}
+
+h1 {
+	color: blue; 
+	text-align: center;
+	text-decoration: underline; 
+}
+form {
+ display: flex;
+  flex-direction: column; 
+  gap: 8px; 
+  max-width: 300px; 
+  margin: 0 auto; 
+}
+input { 
+	padding: 8px; 
+	border: 1px solid #999;
+	border-radius: 4px; 
+}
+#button { 
+	background: navy; 
+	color: white; border: 
+	none; padding: 8px;
+}
+.card {
+  	display: flex;
+  	flex-template-columns: repeat(3, 1fr);
+	background: white;
+	border-style: solid;
+	border-color: blue;
+  	border-width: 2px;
+  	border-radius: 10px;
+  	padding: 2px 16px;
+}
